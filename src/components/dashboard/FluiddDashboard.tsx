@@ -175,6 +175,15 @@ export const FluiddDashboard: React.FC<FluiddDashboardProps> = ({
             </div>
           </div>
 
+          {/* Way home: back to the brokenbranch.dev lab index */}
+          <a
+            href="https://www.brokenbranch.dev/labs/"
+            className="text-[11px] text-slate-400 hover:text-sky-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400 rounded px-1 whitespace-nowrap"
+            data-testid="link-back-to-lab"
+          >
+            ← back to the lab
+          </a>
+
           {/* Printer State Badge */}
           <div
             className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-xs font-mono font-semibold transition-all ${statusInfo.badgeClass}`}
