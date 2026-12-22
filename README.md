@@ -38,7 +38,7 @@ Drag any real `.gcode` file onto the model panel and it will print that instead.
 | `npm run smoke` | 13 production checks against the built bundle |
 | `npm run verify` | Build, then test, then smoke — what CI runs |
 
-Requires Node 18+. Rendering needs WebGL2, so use a current browser.
+Requires Node 18+ (Node 20+ to run the tests). Rendering needs WebGL2, so use a current browser.
 
 ---
 
